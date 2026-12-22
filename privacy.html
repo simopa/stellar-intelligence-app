@@ -23,6 +23,16 @@
         a { color: #007aff; text-decoration: none; }
         hr { border: none; border-top: 1px solid #e0e0e0; margin: 2.5rem 0 1rem; }
         .footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid #e0e0e0; color: #999; font-size: 0.85rem; }
+        .platforms { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: .75rem 0 1.5rem; }
+        .platforms a { padding: .35rem 0; }
+        h1, h2, h3 { line-height: 1.3; }
+        h3 { margin: 1.5rem 0 .45rem; font-size: 1.05rem; }
+        .ios { border-top: 1px solid #ccc; margin-top: 2rem; padding-top: 1rem; }
+        .ios h2 { font-size: 1.4rem; margin-top: .5rem; }
+        [id] { scroll-margin-top: 1rem; }
+        code { overflow-wrap: anywhere; }
+        a { color: #005bbd; text-decoration: underline; text-underline-offset: .15em; }
+        .footer { color: #666; }
     </style>
 </head>
 <body>
@@ -30,9 +40,10 @@
 
     <section id="en" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="subtitle">Stellar Intelligence for Android — natal charts, transits and synastry</p>
+    <div class="platforms"><a href="#android-en">Android</a><a href="#ios-en">iPhone · iPad</a></div>
+    <p class="subtitle" id="android-en">Stellar Intelligence for Android — natal charts, transits and synastry</p>
 
-    <p>Stellar Intelligence is published by Simone Pacchiele. This page describes version 1.0 for Android.</p>
+    <p>Stellar Intelligence is published by Simone Pacchiele. This section describes version 1.0 for Android.</p>
 
     <h2>Your charts stay on your phone</h2>
     <p>The charts you create, with their names, birth data, favorites, birth-time comparisons and private notes, are stored only on your phone, in the app’s own storage. The same holds for your settings: language, date format, chart style and the place chosen for the current sky. None of this is sent to us or to anyone else.</p>
@@ -67,15 +78,31 @@
 
     <h2>Contact</h2>
     <p>For any question, write to <a href="mailto:simon@ctrino.com">simon@ctrino.com</a>.</p>
+
+    <div class="ios" id="ios-en">
+        <h2>Stellar Intelligence for iPhone and iPad</h2>
+        <div class="platforms"><a href="#ios-en" lang="en">English</a><a href="#ios-it" lang="it">Italiano</a><a href="#ios-es" lang="es">Español</a><a href="#android-en">Android</a></div>
+        <p>On iPhone and iPad you can look up cities in the atlas and calculate charts offline. The app has no accounts of its own, ads, tracking or usage analytics.</p>
+        <h3>Data on your device</h3>
+        <p>Saved charts, names, birth dates, times and places, birth-time comparisons, favorites and private notes stay in the local archive. You can delete individual charts in My charts. Deleting the app also deletes its local archive. The app marks the archive for exclusion from device backups. Backups may include preferences such as the place you chose for the current sky.</p>
+        <h3>Exporting and sharing</h3>
+        <p>You decide whether to save or share an image, a PDF or a copy of the archive and choose its destination. The PDF includes the chart name and birth data and can include comparisons and midpoints. Images and PDFs omit private notes.</p>
+        <p>The <code>.stellarintelligence</code> file includes private notes in plain text. Anyone with access to the file can read them. Protect exported copies and delete them separately from the destinations you chose. Only enter or share other people’s information with permission.</p>
+        <h3>Forecast and the App Store</h3>
+        <p>Forecast is an optional one-time purchase. The app uses StoreKit to show the price, buy or restore Forecast and check access. Apple handles payment. The app sends no charts, birth data or notes to Apple for these operations. See <a href="https://www.apple.com/legal/privacy/data/en/app-store/">Apple’s App Store privacy notice</a>.</p>
+        <p>If you choose to share analytics with developers, Apple may provide us with diagnostic information to help find and fix errors.</p>
+        <p>For privacy questions, contact Simone Pacchiele at <a href="mailto:simon@ctrino.com">simon@ctrino.com</a>.</p>
+    </div>
     </section>
 
     <hr>
 
     <section id="it" lang="it">
     <h1>Informativa sulla privacy</h1>
-    <p class="subtitle">Stellar Intelligence per Android — tema natale, transiti e sinastria</p>
+    <div class="platforms"><a href="#android-it">Android</a><a href="#ios-it">iPhone · iPad</a></div>
+    <p class="subtitle" id="android-it">Stellar Intelligence per Android — tema natale, transiti e sinastria</p>
 
-    <p>Stellar Intelligence è pubblicata da Simone Pacchiele. Questa pagina descrive la versione 1.0 per Android.</p>
+    <p>Stellar Intelligence è pubblicata da Simone Pacchiele. Questa sezione descrive la versione 1.0 per Android.</p>
 
     <h2>Le carte restano sul telefono</h2>
     <p>Le carte che crei, con nomi, dati di nascita, preferite, confronti fra orari e note private, sono salvate solo sul tuo telefono, nello spazio dell’app. Lo stesso vale per le impostazioni: lingua, formato della data, stile della carta e luogo scelto per il cielo di adesso. Niente di tutto questo viene inviato a noi o ad altri.</p>
@@ -110,15 +137,31 @@
 
     <h2>Contatti</h2>
     <p>Per qualsiasi domanda scrivi a <a href="mailto:simon@ctrino.com">simon@ctrino.com</a>.</p>
+
+    <div class="ios" id="ios-it">
+        <h2>Stellar Intelligence per iPhone e iPad</h2>
+        <div class="platforms"><a href="#ios-en" lang="en">English</a><a href="#ios-it" lang="it">Italiano</a><a href="#ios-es" lang="es">Español</a><a href="#android-it">Android</a></div>
+        <p>Su iPhone e iPad puoi cercare le città nell’atlante e calcolare le carte senza connessione. L’app non richiede un account proprio, non mostra pubblicità e non usa strumenti di tracciamento o di analisi dell’utilizzo.</p>
+        <h3>Dati sul dispositivo</h3>
+        <p>Le carte salvate, i nomi, le date, le ore e i luoghi di nascita, i confronti tra orari, le preferite e le note private restano nell’archivio locale. Puoi eliminare una carta da «Le mie carte». Eliminando l’app elimini anche il suo archivio locale. L’app contrassegna l’archivio per escluderlo dal backup del dispositivo. Il backup può includere le preferenze, tra cui il luogo scelto per «Cielo di adesso».</p>
+        <h3>Esportazione e condivisione</h3>
+        <p>Decidi tu se salvare o condividere un’immagine, un PDF o una copia dell’archivio e scegli la destinazione. Il PDF contiene il nome della carta e i dati di nascita e può includere confronti e punti medi. Le note private sono escluse da immagini e PDF.</p>
+        <p>Il file <code>.stellarintelligence</code> contiene anche le note private in chiaro. Chi ha accesso al file può leggerle. Proteggi le copie esportate e cancellale separatamente dalle destinazioni che hai scelto. Inserisci o condividi dati di altre persone solo se hai l’autorizzazione.</p>
+        <h3>Forecast e App Store</h3>
+        <p>Forecast è un acquisto facoltativo una tantum. L’app usa StoreKit per mostrare il prezzo, acquistare Forecast, ripristinarlo e verificare l’accesso. Apple gestisce il pagamento. Per queste operazioni l’app non invia ad Apple carte, dati di nascita o note. Consulta l’<a href="https://www.apple.com/legal/privacy/data/it/app-store/">informativa di Apple sull’App Store</a>.</p>
+        <p>Se hai scelto di condividere le informazioni di analisi con gli sviluppatori, Apple può fornirci dati diagnostici per individuare e correggere errori.</p>
+        <p>Per domande sulla privacy scrivi a Simone Pacchiele <a href="mailto:simon@ctrino.com">simon@ctrino.com</a>.</p>
+    </div>
     </section>
 
     <hr>
 
     <section id="es" lang="es">
     <h1>Política de privacidad</h1>
-    <p class="subtitle">Stellar Intelligence para Android — carta natal, tránsitos y sinastría</p>
+    <div class="platforms"><a href="#android-es">Android</a><a href="#ios-es">iPhone · iPad</a></div>
+    <p class="subtitle" id="android-es">Stellar Intelligence para Android — carta natal, tránsitos y sinastría</p>
 
-    <p>Stellar Intelligence está publicada por Simone Pacchiele. Esta página describe la versión 1.0 para Android.</p>
+    <p>Stellar Intelligence está publicada por Simone Pacchiele. Esta sección describe la versión 1.0 para Android.</p>
 
     <h2>Las cartas se quedan en el teléfono</h2>
     <p>Las cartas que creas, con sus nombres, datos de nacimiento, favoritas, comparaciones entre horas y notas privadas, se guardan solo en tu teléfono, en el espacio de la app. Lo mismo vale para los ajustes: idioma, formato de fecha, estilo de la carta y lugar elegido para el cielo actual. Nada de esto se nos envía a nosotros ni a nadie.</p>
@@ -153,8 +196,23 @@
 
     <h2>Contacto</h2>
     <p>Para cualquier pregunta escribe a <a href="mailto:simon@ctrino.com">simon@ctrino.com</a>.</p>
+
+    <div class="ios" id="ios-es">
+        <h2>Stellar Intelligence para iPhone y iPad</h2>
+        <div class="platforms"><a href="#ios-en" lang="en">English</a><a href="#ios-it" lang="it">Italiano</a><a href="#ios-es" lang="es">Español</a><a href="#android-es">Android</a></div>
+        <p>En el iPhone y el iPad puedes buscar ciudades en el atlas y calcular cartas sin conexión. La app no requiere una cuenta propia ni utiliza publicidad, rastreo o análisis de uso.</p>
+        <h3>Datos en tu dispositivo</h3>
+        <p>Las cartas guardadas, los nombres, las fechas, horas y lugares de nacimiento, las comparaciones de horas, las favoritas y las notas privadas permanecen en el archivo local. Puedes eliminar cada carta desde Mis cartas. Al eliminar la app también eliminas su archivo local. La app marca el archivo para excluirlo de las copias de seguridad del dispositivo. Estas pueden incluir las preferencias, como el lugar elegido para el cielo actual.</p>
+        <h3>Exportar y compartir</h3>
+        <p>Tú decides si quieres guardar o compartir una imagen, un PDF o una copia del archivo y eliges el destino. El PDF contiene el nombre de la carta y los datos de nacimiento y puede incluir comparaciones y puntos medios. Las imágenes y los PDF no incluyen las notas privadas.</p>
+        <p>El fichero <code>.stellarintelligence</code> incluye las notas privadas en texto sin cifrar. Cualquier persona con acceso al fichero puede leerlas. Protege las copias exportadas y elimínalas por separado de los destinos que elegiste. Introduce o comparte datos de otras personas solo con autorización.</p>
+        <h3>Forecast y el App Store</h3>
+        <p>Forecast es una compra opcional de pago único. La app usa StoreKit para mostrar el precio, comprar o restaurar Forecast y comprobar el acceso. Apple gestiona el pago. La app no envía a Apple cartas, datos de nacimiento ni notas para estas operaciones. Consulta el <a href="https://www.apple.com/legal/privacy/data/es/app-store/">aviso de privacidad de Apple sobre el App Store</a>.</p>
+        <p>Si has elegido compartir información de análisis con los desarrolladores, Apple puede facilitarnos datos de diagnóstico para detectar y corregir errores.</p>
+        <p>Para consultas sobre privacidad, escribe a Simone Pacchiele <a href="mailto:simon@ctrino.com">simon@ctrino.com</a>.</p>
+    </div>
     </section>
 
-    <div class="footer">Last updated: December 20, 2026</div>
+    <div class="footer">Last updated · 22 December 2026</div>
 </body>
 </html>
